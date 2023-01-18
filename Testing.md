@@ -5,7 +5,7 @@ graph TD;
   A1[PR] --> B[Build Radosgw & Unit Tests];
   A3[Buildenv Container] --> B[Build Radosgw & Unit Tests];
 
-  B --> I[Store Artifacts for other Analysis];
+  B --> I[Store Artifacts for other Analysis]:::red;
 
   A2[Runtime Container] ---> D[Run Unit Tests];
   B ---> D[Run Unit Tests];
