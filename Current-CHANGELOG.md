@@ -33,3 +33,4 @@
 
 - UI:
   - It is not possible to remove all tags (gh#aquarist-labs/s3gw#314).
+  - It is not possible to change the bucket owner (gh#aquarist-labs/s3gw#86).
