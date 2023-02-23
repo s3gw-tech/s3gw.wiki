@@ -5,7 +5,7 @@
 - SFS/Backend
   - Object Locking retention modes [#111](https://github.com/aquarist-labs/ceph/pull/111)
     - Add the ability to set the default bucket'retention configuration for both GOVERNANCE/COMPLIANCE modes.
-    - Add the ability to set an explicit retention mode on object's versions with put_object().
+    - Add the ability to set an explicit retention mode on object's versions with `put_object()`.
 
 ## Fixes
 
