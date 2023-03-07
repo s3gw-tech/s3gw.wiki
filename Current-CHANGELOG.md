@@ -9,6 +9,7 @@
 
 - UI
   - Add support for bucket object locking [#127](https://github.com/aquarist-labs/s3gw-ui/pull/127).
+  - Improve the object browser navigation bar [#144](https://github.com/aquarist-labs/s3gw-ui/pull/144).
 
 ## Fixes
 
