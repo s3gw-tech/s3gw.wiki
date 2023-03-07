@@ -7,6 +7,9 @@
     - Add the ability to set the default bucket'retention configuration for both GOVERNANCE/COMPLIANCE modes.
     - Add the ability to set an explicit retention mode on object's versions with `put_object()`.
 
+- UI
+  - Add support for bucket object locking [#127](https://github.com/aquarist-labs/s3gw-ui/pull/127).
+
 ## Fixes
 
 ## Breaking Changes
