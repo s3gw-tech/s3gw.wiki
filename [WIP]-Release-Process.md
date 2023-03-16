@@ -5,7 +5,7 @@ title: Release Process
 flowchart LR
   start --> ceph-branch --> ceph-tag
   start --> ui-branch --> ui-tag
-  start --> charts-branch --> charts-tag
+  start --> charts-branch --> change-version-in-Charts.yaml --> charts-tag
   start --> create-release-notes --> update-submodules
 
   ceph-tag & ui-tag & charts-tag --> update-submodules
