@@ -2,8 +2,11 @@
 ---
 title: Release Process
 ---
-stateDiagram-v2
+gitGraph
 
-  [*] --> ceph-branch[Create release branch in aquarist-labs/ceph repo]
-  ceph-branch --> ceph-tag[Create signed and annotated tag on release branch in ceph repo]
+  commit
+  commit
+  commit
+  branch s3gw-vX.Y.x
+  tag s3gw-vX.Y.Z
 ```
