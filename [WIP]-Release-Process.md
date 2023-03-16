@@ -2,11 +2,11 @@
 ---
 title: Release Process
 ---
-gitGraph
+flowchart LR
+  start --> ceph-branch --> ceph-tag
+  start --> ui-branch --> ui-tag
+  start --> charts-branch --> charts-tag
 
-  commit
-  commit
-  commit
-  branch s3gw-vX.Y.x
-  tag s3gw-vX.Y.Z
+  ceph-tag & ui-tag & charts-tag --> update-submodules
+  update-submodules --> s3gw-branch --> s3gw-tag -- wait for build to complete --> release
 ```
