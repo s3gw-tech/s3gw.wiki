@@ -6,7 +6,10 @@
 
 - UI
 
-## Fixes
+## Changes
+
+- UI
+  - Display object data more intuitively https://github.com/aquarist-labs/s3gw/issues/350.
 
 ## Breaking Changes
 
