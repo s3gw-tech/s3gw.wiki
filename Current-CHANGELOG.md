@@ -7,6 +7,8 @@
 - UI
   - Add button to copy the current path of the object browser to the clipboard [#PR149](https://github.com/aquarist-labs/s3gw-ui/pull/149).
 
+- Rebase to Ceph Upstream (0e2e7d594b8d742456c3b93965b99318679ff2fe, Sun Mar 12 19:00:44 2023 -0400)
+
 ## Changes
 
 - UI
