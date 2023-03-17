@@ -5,6 +5,7 @@
 - SFS/Backend
 
 - UI
+  - Add button to copy the current path of the object browser to the clipboard [#PR149](https://github.com/aquarist-labs/s3gw-ui/pull/149).
 
 ## Changes
 
