@@ -1,4 +1,4 @@
-# v0.13.0 - UNRELEASED
+# v0.13.0 - 2023-03-09
 
 ## Features
 
