@@ -3,6 +3,7 @@
 ## Features
 
 - SFS/Backend
+  - Object Lock - Legal holds [#128](https://github.com/aquarist-labs/ceph/pull/128) 
 
 - UI
   - Add button to copy the current path of the object browser to the clipboard [#PR149](https://github.com/aquarist-labs/s3gw-ui/pull/149).
