@@ -3,10 +3,11 @@
 ## Features
 
 - SFS/Backend
-  - Object Lock - Legal holds [#128](https://github.com/aquarist-labs/ceph/pull/128) 
+  - Object Lock - Legal holds [#PR128](https://github.com/aquarist-labs/ceph/pull/128) 
 
 - UI
   - Add button to copy the current path of the object browser to the clipboard [#PR149](https://github.com/aquarist-labs/s3gw-ui/pull/149).
+  - Lifecycle management [#PR155](https://github.com/aquarist-labs/s3gw-ui/pull/155).
 
 - Rebase to Ceph Upstream (0e2e7d594b8d742456c3b93965b99318679ff2fe, Sun Mar 12 19:00:44 2023 -0400)
 
