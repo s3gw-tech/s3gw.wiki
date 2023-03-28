@@ -4,7 +4,9 @@
 
 - SFS/Backend
   - Object Lock - Legal holds [#PR128](https://github.com/aquarist-labs/ceph/pull/128) 
-
+  - Remove object cache https://github.com/aquarist-labs/ceph/pull/124
+  - Remove _writing_ object state. Writes no longer need to constantly update the object state during IO.
+  - Index common queried metadata database columns. https://github.com/aquarist-labs/ceph/pull/126
 - UI
   - Add button to copy the current path of the object browser to the clipboard [#PR149](https://github.com/aquarist-labs/s3gw-ui/pull/149).
   - Lifecycle management [#PR155](https://github.com/aquarist-labs/s3gw-ui/pull/155).
@@ -19,6 +21,6 @@
 
 ## Breaking Changes
 
-- SFS/Backend
+- SFS/Backend: _writing_ object state removed
 
 ## Known Issues
