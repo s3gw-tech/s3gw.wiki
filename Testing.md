@@ -30,3 +30,23 @@ graph TD;
   click D "https://github.com/aquarist-labs/ceph/blob/30124fece2598905bf3599d6a8ef9ca3ef55b3db/.github/workflows/build-test-radosgw.yml#L46" _blank
   click E "https://github.com/aquarist-labs/ceph/blob/30124fece2598905bf3599d6a8ef9ca3ef55b3db/.github/workflows/build-test-radosgw.yml#L58" _blank
 ```
+
+
+## PR Testing RFC
+
+```mermaid
+graph TD;
+  B1[build unit test container] --> R1[run unit test container]
+  R1 -- Failure --> R[Reject]
+  R1 -- Success --> B2[build s3gw container]
+
+  B2 --> R2[run s3gw container & integration tests]
+  R2 -- Failure --> R
+  R2 -- Success --> R3[run s3gw container & smoke tests]
+
+  R3 -- Failure --> R
+  R3 -- Success --> R4[run s3gw container & s3tests (regression)]
+
+  R4 -- Failure --> R
+  R4 -- Success --> S[store s3tests results]
+```
