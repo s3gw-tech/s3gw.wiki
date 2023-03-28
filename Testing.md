@@ -36,17 +36,17 @@ graph TD;
 
 ```mermaid
 graph TD;
-  B1[build unit test container] --> R1[run unit test container]
-  R1 -- Failure --> R[Reject]
-  R1 -- Success --> B2[build s3gw container]
+  B1[build unit test container] --> R1[run unit test container];
+  R1 -- Failure --> R[Reject];
+  R1 -- Success --> B2[build s3gw container];
 
-  B2 --> R2[run s3gw container & integration tests]
-  R2 -- Failure --> R
-  R2 -- Success --> R3[run s3gw container & smoke tests]
+  B2 --> R2[run s3gw container & integration tests];
+  R2 -- Failure --> R;
+  R2 -- Success --> R3[run s3gw container & smoke tests];
 
-  R3 -- Failure --> R
-  R3 -- Success --> R4[run s3gw container & s3tests (regression)]
+  R3 -- Failure --> R;
+  R3 -- Success --> R4[run s3gw container & s3tests (regression)];
 
-  R4 -- Failure --> R
-  R4 -- Success --> S[store s3tests results]
+  R4 -- Failure --> R;
+  R4 -- Success --> S[store s3tests results];
 ```
