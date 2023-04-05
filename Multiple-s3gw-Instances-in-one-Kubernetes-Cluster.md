@@ -10,11 +10,17 @@ flowchart LR;
   subgraph cluster [Kubernetes]
     direction TB;
 
-
     subgraph node1[Node 1]
       direction LR;
 
-      s3gw-ui1[s3gw-ui];
+      subgraph s3gw1[s3gw 1]
+        direction TB;
+
+        bucket1;
+        bucket2;
+      end
+
+      volume1[Longhorn Volume 1];
 
       subgraph storage1
         direction TB;
@@ -24,12 +30,17 @@ flowchart LR;
       end
     end
 
-
     subgraph node2[Node 2]
       direction LR;
 
-      s3gw1[s3gw 1];
-      volume1[Longhorn Volume 1];
+      subgraph s3gw2[s3gw 2]
+        direction TB;
+
+        bucket3;
+        bucket4;
+      end
+
+      volume2[Longhorn Volume 2];
 
       subgraph storage2
         direction TB;
@@ -39,43 +50,30 @@ flowchart LR;
       end
     end
 
-    subgraph node3[Node 3]
-      direction LR;
-
-      s3gw2[s3gw 2];
-      volume2[Longhorn Volume 2];
-
-      subgraph storage4
-        direction TB;
-
-        disk5;
-        disk6;
-      end
-    end
-
     subgraph ingress[Ingress]
       subgraph ingress1[s3gw 1 ingress]
         direction TB;
 
-        i1[endpoint-1.s3.kubernetes.cluster];
-        i2[ui-1.s3.kubernetes.cluster];
+        i1["bucket{1,2}.s3gw1.endpoint"];
       end
 
       subgraph ingress2[s3gw 2 ingress]
         direction TB;
-        i3[endpoint-2.s3.kubernetes.cluster];
+        i2["bucket{3,4}.s3gw2.endpoint"];
       end
     end
   end
 
   c1[S3 client];
-  c2[Web client];
 
-  c1 --> i1 --> s3gw1 --> volume1;
-  c2 --> i2 --> s3gw-ui1;
-  c1 --> i3 --> s3gw2 --> volume2;
+  c1 --> i1;
+  i1 --> bucket1;
+  i1 --> bucket2;
 
-  s3gw-ui1 --> s3gw1;
-  volume1 --> disk1 & disk3 & disk5;
-  volume2 --> disk2 & disk4 & disk6;
+  c1 --> i2;
+  i2 --> bucket3;
+  i2 --> bucket4;
+
+  s3gw1 --> volume1 --> disk1 & disk3;
+  s3gw2 --> volume2 --> disk2 & disk4;
 ```
