@@ -1,4 +1,4 @@
-Overview of the highlevel architecture of a three-node Kubernetes cluster with two instances of the s3gw deployed on top of longhorn. One instance has the UI enabled, the other instance does not have the UI enabled.
+Overview of the highlevel architecture of a two-node Kubernetes cluster with two instances of the s3gw, two bucktes and its own volume each:
 
 ```mermaid
 ---
