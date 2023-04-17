@@ -3,7 +3,7 @@
 ## Features
 
 - SFS/Backend
-  - xxxxx
+  - Improve error handling and robustness of non-multipart PUT operations https://github.com/aquarist-labs/ceph/pull/119
 - UI
   - xxxxx
 - Telemetry  https://github.com/aquarist-labs/s3gw/issues/423 https://github.com/aquarist-labs/ceph/pull/133
@@ -21,4 +21,4 @@
 
 ## Known Issues
 
-- xxxxx
+- Non-versioned GETs may observe dirty data of concurrent non-multipart PUTs
