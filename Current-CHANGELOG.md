@@ -5,7 +5,7 @@
 - SFS/Backend
   - Improve error handling and robustness of non-multipart PUT operations https://github.com/aquarist-labs/ceph/pull/119
 - UI
-  - xxxxx
+  - Add tags support for objects (https://github.com/aquarist-labs/s3gw/issues/304).
 - Telemetry  https://github.com/aquarist-labs/s3gw/issues/423 https://github.com/aquarist-labs/ceph/pull/133
   - The backend now periodically exchanges data with our upgrade responder. 
 
