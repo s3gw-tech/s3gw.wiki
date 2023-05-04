@@ -1,6 +1,6 @@
 # CHANGELOG
 
-* [v0.15.0 - UNRELEASED](https://github.com/aquarist-labs/s3gw/wiki/Current-CHANGELOG)
+* [v0.15.0 - 2023-04-28](https://github.com/aquarist-labs/s3gw/blob/main/docs/release-notes/s3gw-v0.15.0.md)
 * [v0.14.0 - 2023-03-30](https://github.com/aquarist-labs/s3gw/blob/main/docs/release-notes/s3gw-v0.14.0.md)
 * [v0.13.0 - 2023-03-09](https://github.com/aquarist-labs/s3gw/blob/main/docs/release-notes/s3gw-v0.13.0.md)
 * [v0.12.0 - 2023-02-17](https://github.com/aquarist-labs/s3gw/blob/main/docs/release-notes/s3gw-v0.12.0.md)
